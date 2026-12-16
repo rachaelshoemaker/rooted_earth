@@ -1,0 +1,159 @@
+@charset="utf-8";
+/*CSS Documant*/
+
+/*Selector {declaration property: declaration value;}*/
+
+body {
+	background-color:#B9C8BC;
+	}
+
+#wrapper {
+	width: 80%; 
+	margin-right:auto; 
+	margin-left:auto; 
+	min-width: 1200px;
+	max-width: 1480px;
+}
+
+h1 {
+	font-size:72px;
+	font-family: Bondi MT;
+	color:#A7A88A;
+	background-color:#3A6A59;
+	text-align:center;
+	padding-top:50px;
+	padding-bottom:50px;
+	}
+
+h2 {
+	color:#3A6A59;
+	font-size: 40px;
+	font-family: Bondi MT;
+	text-align:right;
+	padding-right:6em;
+	}
+
+h3 {
+	font-size: 44px;
+	color:#3A6A59;
+	font-family: Bondi MT;
+	}	
+	
+
+nav {
+	font-size: 20px;
+	font-Family: Bondi MT;
+	color:#3A6A59;
+	background-color:#A7A88A;
+	text-align:center;
+	padding-top: 15px;
+	padding-bottom: 15px;
+	word-spacing:30px;
+	}
+
+nav a:link {
+	color:#B9C8BC;
+}
+
+nav a:visited {
+	color:#3A6A59;
+}
+
+nav a:hover {
+	color:#3A6A59;
+}
+
+#home {
+	line-height: 1.5;
+	color:#3A6A59;
+	font-size: 28px;
+	font-family: Bondi MT;
+	background-color:#D6C18A;
+	border:3px solid black;	
+	margin-left:50%;
+	padding-left:25px;	
+	}
+
+#goal {
+	line-height: 1.5;
+	color:#3A6A59;
+	font-size: 28px;
+	font-family: Bondi MT;
+	background-color:#D6C18A;
+	border:3px solid black;
+	padding-left:15px;
+	padding-right:15px;
+}
+
+#tips {
+	line-height: 1.5;
+	color:#3A6A59;
+	font-size: 28px;
+	font-family: Bondi MT;
+	background-color:#D6C18A;
+	border:3px solid black;	
+	margin-left:50%;
+	padding-left:25px;	
+	margin-top:30px;
+}
+
+#contact {
+	border:3px solid black;	
+	width:500px;
+	height:400px;
+	margin-top:2em;
+	padding-right:50px;
+	padding-left:40px;
+}
+
+.logo {
+	 height:100px;
+	 width:140px;
+	 float:left;
+	margin-left:55px;
+}
+
+.act {
+	font-size:24px;
+	color:#3A6A59;
+	font-family:Bondi MT;
+}
+
+.swallow {
+	height:440px;
+	width:500px;
+	margin-top:20px;
+	margin-bottom:25px;
+	margin-left:30px;
+	float:left;
+}
+
+.honeybee {
+	height:440px;
+	width:280px;
+	margin-bottom:25px;
+	margin-right:100%;
+	margin-left:30px;
+}
+
+.mushroom {
+	float:left;
+	height:550px;
+	width:335px;
+	margin-left:85px;
+	}
+
+button {
+	color:#3A6A59;
+	background-color:#D6C18A;
+	Width: 35%;
+	}
+
+footer {
+	color:#3A6A59;
+	text-align:center;	
+	margin-top: 20px; 
+	font-size: 16px; 
+	padding-top: 110px;
+	}
+
