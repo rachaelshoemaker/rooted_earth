@@ -1,44 +1,163 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8"> 
-<title> Rooted Earth </title>
-<link rel="stylesheet" type="text.css" href="reset.css">
-<link rel="stylesheet" type="text/css" href="css/style_sheet.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Rooted Earth's greenhouse vision, its focus on native plants, pollinators, and community learning.">
+  <title>About Us | Rooted Earth Greenhouse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style_sheet.css">
+  <style>
+    .page-hero {
+      min-height: 330px;
+      display: grid;
+      place-items: center;
+      padding: 65px 24px;
+      text-align: center;
+      color: var(--cream);
+      background: linear-gradient(rgba(23,41,29,.72), rgba(23,41,29,.72)), url("images/swallowtail.jpg") center 44%/cover no-repeat;
+    }
+    .page-hero h1 {
+      margin: 0;
+      font: 500 clamp(42px, 6vw, 66px)/1.1 var(--serif);
+    }
+    .page-hero .eyebrow { margin-bottom: 14px; }
+    .page-hero p:last-child { max-width: 620px; margin: 16px auto 0; color: #eee8d9; }
+    .story-section {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 76px 0;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: clamp(35px, 7vw, 90px);
+    }
+    .story-copy h2, .values-heading h2 {
+      margin: 0 0 18px;
+      color: var(--forest);
+      font: 500 clamp(32px, 4vw, 46px)/1.15 var(--serif);
+    }
+    .story-copy p:not(.eyebrow) { color: #4d594d; font-size: 15px; }
+    .story-image {
+      min-height: 390px;
+      overflow: hidden;
+      border-radius: 14px;
+      box-shadow: 18px 18px 0 var(--cream-deep);
+    }
+    .story-image img { display: block; width: 100%; height: 390px; object-fit: cover; }
+    .values-section { padding: 65px 24px 75px; background: var(--cream-deep); }
+    .values-heading { max-width: 720px; margin: 0 auto 35px; text-align: center; }
+    .values-heading p:not(.eyebrow) { color: var(--muted); }
+    .values-grid {
+      width: min(1120px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .value-card {
+      padding: 30px 25px;
+      border: 1px solid rgba(100,115,71,.2);
+      border-radius: 12px;
+      background: var(--cream);
+      text-align: center;
+    }
+    .value-icon { color: var(--moss); font-size: 32px; }
+    .value-card h3 { margin: 12px 0 8px; color: var(--forest); font: 600 21px var(--serif); }
+    .value-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    @media (max-width: 760px) {
+      .story-section { grid-template-columns: 1fr; padding: 55px 0; }
+      .story-image, .story-image img { min-height: 280px; height: 280px; }
+      .values-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
-
 <body>
-<div id="wrapper">
-	<header><h1><img src="images/Logo.jpg" class="logo"/> Rooted Earth Greenhouse </h1></header>
-	<nav><a href="index.html"> Home</a>
-		<a href="about_us.html"> Contact</a>
-		<a href="shop.html"> Shop</a>
-		<a href="tips.html"> Tips</a>
-		<a href="activities.html"> Activities </a>
-	</nav>
-	
-<main>
-	<h3> Our Goal</h3>
-<div id="goal">
-	<p> Our main goal is to help the Wisconsin ecosystem, and to bring native plants back into the area. We strive to help the local pollinators thrive, and to help the community come together. We are hopeful that with a little education on the plants that will thrive here and a little bit of love that we can achieve great things.</p>
-</div>	
-<div id="contact">
-	<h3>Contact Us</h3>
-		<form method="post" action="https://bangerc.stoutmartech.com/dmt275/class9-form.php">
-		<p><label>Name:</label>
-			<input type="test" name="name"></p>
-		<p><label>Email:</label>
-			<input type="email" name="email"></p>
-		<p><label>Address:</label>
-			<input type="address" name="address"></p>
-		<p><label>Comments:</label>
-			<textarea name="comments"></textarea></p>
-			<input class="submitbtn" type="submit" value="Send Form">
-		</form>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Rooted Earth Greenhouse home">
+      <span class="brand-mark" aria-hidden="true">❧</span>
+      <span class="brand-name">Rooted Earth<span>GREENHOUSE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="about_us.html" aria-current="page">About Us</a>
+      <a href="shop.html">Shop</a>
+      <a href="tips.html">Tips</a>
+      <a href="activities.html">Activities</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-</div>
-</main>
-<footer> Copyright &copy; Rooted Earth 2024</footer>
-</div>
+  <main>
+    <section class="page-hero">
+      <div>
+        <p class="eyebrow">Rooted in nature • Growing together</p>
+        <h1>Our Story</h1>
+        <p>A greenhouse vision built around native plants, thriving pollinators, and a community that grows together.</p>
+      </div>
+    </section>
+
+    <section class="story-section">
+      <div class="story-copy">
+        <p class="eyebrow eyebrow-dark">A purpose close to home</p>
+        <h2>Growing a stronger connection to nature</h2>
+        <p>Rooted Earth was imagined as a family-centered greenhouse with a simple goal: help the Wisconsin ecosystem thrive by encouraging the return of native plants and supporting the pollinators that depend on them.</p>
+        <p>We believe that small steps can make a meaningful difference. Learning which plants grow well in our area, creating welcoming spaces for pollinators, and sharing knowledge can help people feel more connected to the natural world around them.</p>
+        <p>Just as important, Rooted Earth celebrates community. Through approachable information and family-friendly activities, the vision is to bring people together to discover, learn, and grow.</p>
+      </div>
+      <figure class="story-image">
+        <img src="images/mushroom.jpg" alt="A mushroom growing among green woodland plants">
+      </figure>
+    </section>
+
+    <section class="values-section">
+      <div class="values-heading">
+        <p class="eyebrow eyebrow-dark">What guides us</p>
+        <h2>Rooted in a few simple beliefs</h2>
+        <p>A healthy landscape starts with care, curiosity, and an appreciation for the small things that make an ecosystem work.</p>
+      </div>
+      <div class="values-grid">
+        <article class="value-card">
+          <span class="value-icon" aria-hidden="true">❀</span>
+          <h3>Native Plants</h3>
+          <p>Encourage plants that belong in our region and help support the local environment.</p>
+        </article>
+        <article class="value-card">
+          <span class="value-icon" aria-hidden="true">✿</span>
+          <h3>Pollinator Support</h3>
+          <p>Recognize the important role butterflies, bees, and other beneficial insects play.</p>
+        </article>
+        <article class="value-card">
+          <span class="value-icon" aria-hidden="true">♧</span>
+          <h3>Community Learning</h3>
+          <p>Make it easier for families and neighbors to learn about plants and nature together.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-banner">
+      <div>
+        <p class="eyebrow">Grow • Learn • Thrive</p>
+        <h2>Let's Grow Together</h2>
+        <p>Explore simple ways to care for plants and welcome pollinators.</p>
+      </div>
+      <a class="button button-light" href="tips.html">Explore Helpful Tips <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">Rooted Earth <span>GREENHOUSE</span></a>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="about_us.html" aria-current="page">About Us</a>
+      <a href="shop.html">Shop</a>
+      <a href="tips.html">Tips</a>
+      <a href="activities.html">Activities</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="copyright">A greenhouse concept celebrating plants, pollinators, and community.</p>
+  </footer>
 </body>
 </html>
