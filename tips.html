@@ -1,38 +1,339 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8"> 
-<title> Rooted Earth </title>
-<link rel="stylesheet" type="text.css" href="reset.css">
-<link rel="stylesheet" type="text/css" href="css/style_sheet.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practical gardening tips for growing Wisconsin-native plants, supporting pollinators, and creating a healthy garden.">
+  <title>Gardening Tips | Rooted Earth Greenhouse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style_sheet.css">
+  <style>
+    .tips-intro {
+      max-width: 850px;
+      padding-top: 62px;
+      padding-bottom: 48px;
+      text-align: center;
+    }
+    .tips-intro h2, .tips-section-heading h2, .tips-plant-heading h2 {
+      margin: 0 0 15px;
+      color: var(--forest);
+      font: 500 clamp(32px, 4vw, 46px)/1.15 var(--serif);
+    }
+    .tips-intro > p:not(.eyebrow) { color: #4d594d; }
+    .tips-benefits {
+      padding: 58px 0 64px;
+      background: #eae6d9;
+    }
+    .tips-section-heading {
+      max-width: 760px;
+      margin: 0 auto 32px;
+      text-align: center;
+    }
+    .tips-section-heading > p:last-child { color: #596456; }
+    .tips-card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .tips-card {
+      padding: 25px 23px;
+      border-radius: 13px;
+      background: var(--cream);
+      box-shadow: 0 8px 24px rgba(31,53,37,.07);
+    }
+    .tips-card-icon {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--moss);
+      font-size: 30px;
+      line-height: 1;
+    }
+    .tips-card h3 {
+      margin: 0 0 9px;
+      color: var(--forest);
+      font: 600 22px var(--serif);
+    }
+    .tips-card p { margin: 0; color: #596456; font-size: 13px; }
+    .tips-practice {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(30px, 5vw, 65px);
+      align-items: center;
+      padding-top: 70px;
+      padding-bottom: 70px;
+    }
+    .tips-practice-copy h2, .tips-plant-heading h2 {
+      margin: 0 0 15px;
+      color: var(--forest);
+      font: 500 clamp(32px, 4vw, 44px)/1.15 var(--serif);
+    }
+    .tips-practice-copy > p:not(.eyebrow) { color: #596456; }
+    .tips-list {
+      margin: 22px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .tips-list li {
+      position: relative;
+      margin: 0 0 16px;
+      padding-left: 27px;
+      color: #4d594d;
+      font-size: 14px;
+    }
+    .tips-list li::before {
+      content: "✿";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--moss);
+    }
+    .tips-photo-stack {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 180px 180px;
+      gap: 13px;
+    }
+    .tips-photo-stack figure {
+      position: relative;
+      overflow: hidden;
+      margin: 0;
+      border-radius: 12px;
+      background: var(--sage);
+    }
+    .tips-photo-stack figure:first-child { grid-row: span 2; }
+    .tips-photo-stack img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .tips-photo-stack figcaption {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      padding: 22px 12px 10px;
+      color: white;
+      font-size: 12px;
+      font-weight: 600;
+      background: linear-gradient(transparent, rgba(18,35,23,.75));
+    }
+    .tips-native-plants {
+      padding: 60px 0 68px;
+      background: #eae6d9;
+    }
+    .tips-plant-heading {
+      max-width: 760px;
+      margin: 0 auto 30px;
+      text-align: center;
+    }
+    .tips-plant-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .tips-plant {
+      padding: 21px 19px;
+      border-top: 3px solid var(--gold);
+      border-radius: 9px;
+      background: var(--cream);
+    }
+    .tips-plant h3 {
+      margin: 0 0 4px;
+      color: var(--forest);
+      font: 600 20px var(--serif);
+    }
+    .tips-plant em {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--moss);
+      font: italic 13px var(--serif);
+    }
+    .tips-plant p { margin: 0; color: #596456; font-size: 12px; }
+    .tips-reminder {
+      margin: 0 clamp(20px, 4vw, 55px) 30px;
+      padding: 30px clamp(24px, 5vw, 60px);
+      border-radius: 14px;
+      background: var(--forest);
+      color: var(--cream);
+      text-align: center;
+    }
+    .tips-reminder h2 {
+      margin: 0 0 8px;
+      color: var(--cream);
+      font: 500 clamp(27px, 3vw, 36px)/1.2 var(--serif);
+    }
+    .tips-reminder p { max-width: 760px; margin: 0 auto; color: #e2dfd1; font-size: 14px; }
+    @media (max-width: 900px) {
+      .tips-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tips-plant-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 650px) {
+      .tips-intro { padding-top: 48px; padding-bottom: 38px; }
+      .tips-benefits, .tips-native-plants { padding: 46px 0 50px; }
+      .tips-card-grid, .tips-practice, .tips-plant-grid { grid-template-columns: 1fr; }
+      .tips-practice { padding-top: 48px; padding-bottom: 50px; }
+      .tips-photo-stack { grid-template-rows: 145px 145px; gap: 9px; }
+      .tips-reminder { margin: 0 14px 18px; padding: 26px 22px; }
+    }
+  </style>
 </head>
-
 <body>
-<div id="wrapper">
-		<header><
-    <h1><img src="images/logo.jpg" class="logo"/> Rooted Earth Greenhouse </h1>
-	</header>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Rooted Earth Greenhouse home">
+      <span class="brand-mark" aria-hidden="true">❧</span>
+      <span class="brand-name">Rooted Earth<span>GREENHOUSE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about_us.html">About Us</a>
+      <a href="shop.html">Shop</a>
+      <a class="active" href="tips.html" aria-current="page">Tips</a>
+      <a href="activities.html">Activities</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-		<nav><
-    	<a href="index.html"> Home</a>
-		<a href="contact.html"> Contact</a>
-		<a href="shop.html"> Shop</a>
-		<a href="tips.html"> Tips</a>
-		<a href="activities.html"> Activities </a>
-	</nav>
-	
-	
-<main>
-<img class="swallow" src="images/swallowtail.jpg"/>
-<div id="tips">
-	<h2>Help the Local Pollinators!</h2>
-		<p>There are a lot of different ways that you can help the pollinators around your area. After the greenhouse opens we will have all sorts of tips and tricks that you can do to help at home. We will also provide tips on how to care for your plants.</p>
-</div>
-<img class="honeybee" src="images/honey_bee.jpg"/>
-</div>
-</main>
-<footer><
-     Copyright &copy; Rooted Earth 2024
-	</footer>
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-content">
+        <p class="eyebrow">Grow • Learn • Thrive</p>
+        <h1>Grow a garden<br><em>that gives back.</em></h1>
+        <p>Simple ways to care for your garden, welcome pollinators, and make room for Wisconsin's native plants.</p>
+      </div>
+    </section>
+
+    <section class="tips-intro section-wrap">
+      <p class="eyebrow eyebrow-dark">Gardening with nature</p>
+      <h2>Small Choices Make a Difference</h2>
+      <p>A garden can be more than a beautiful space. The plants you choose can provide food and shelter for local wildlife, support pollinators, and help strengthen the natural landscape around your home.</p>
+      <p>You don't need a large yard to get started. A small garden bed, a few containers, or even one native plant can be a helpful addition.</p>
+    </section>
+
+    <section class="tips-benefits">
+      <div class="section-wrap">
+        <div class="tips-section-heading">
+          <p class="eyebrow eyebrow-dark">Why plant native?</p>
+          <h2>Let Your Garden Do Good</h2>
+          <p>Native plants have developed alongside Wisconsin's wildlife and local growing conditions. That makes them valuable members of a healthy backyard ecosystem.</p>
+        </div>
+        <div class="tips-card-grid">
+          <article class="tips-card">
+            <span class="tips-card-icon" aria-hidden="true">✿</span>
+            <h3>Feed Pollinators</h3>
+            <p>Native flowers offer nectar and pollen to bees, butterflies, and other pollinators. Choosing plants with different bloom times can provide food from spring through fall.</p>
+          </article>
+          <article class="tips-card">
+            <span class="tips-card-icon" aria-hidden="true">♧</span>
+            <h3>Support Local Wildlife</h3>
+            <p>Many native insects depend on particular native plants. Those insects also provide an important food source for birds and other wildlife.</p>
+          </article>
+          <article class="tips-card">
+            <span class="tips-card-icon" aria-hidden="true">⌁</span>
+            <h3>Fit Your Local Conditions</h3>
+            <p>Once established in a suitable spot, many native plants can thrive with less extra watering and care than plants that are not adapted to local conditions.</p>
+          </article>
+          <article class="tips-card">
+            <span class="tips-card-icon" aria-hidden="true">❀</span>
+            <h3>Encourage Biodiversity</h3>
+            <p>A variety of native flowers, grasses, shrubs, and trees creates different food sources and habitats for a wider range of living things.</p>
+          </article>
+          <article class="tips-card">
+            <span class="tips-card-icon" aria-hidden="true">☼</span>
+            <h3>Build a Resilient Garden</h3>
+            <p>When you match a plant to the right sunlight, soil, and moisture, it has a better chance of growing strong and handling typical local conditions.</p>
+          </article>
+          <article class="tips-card">
+            <span class="tips-card-icon" aria-hidden="true">♡</span>
+            <h3>Start Right at Home</h3>
+            <p>Even a small patch of native plants can add useful habitat. Begin with a manageable space and add more as you learn what grows well.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips-practice section-wrap">
+      <div class="tips-practice-copy">
+        <p class="eyebrow eyebrow-dark">A healthy start</p>
+        <h2>Simple Tips for a Happier Garden</h2>
+        <p>A little planning goes a long way. Before planting, take time to notice the conditions in your yard and choose plants that are suited to that space.</p>
+        <ul class="tips-list">
+          <li><strong>Know your sunlight.</strong> Notice whether the area gets full sun, partial shade, or mostly shade.</li>
+          <li><strong>Check your soil and moisture.</strong> Some plants prefer dry, sandy soil, while others do better in moist areas.</li>
+          <li><strong>Water new plants.</strong> Keep them watered as they establish, especially during dry weather. Water needs vary by plant and site.</li>
+          <li><strong>Plant for a long season.</strong> Choose a mix of early-, mid-, and late-season bloomers so pollinators can find food over more of the growing season.</li>
+          <li><strong>Go easy on pesticides.</strong> Avoid routine pesticide use around flowering plants, and look for less harmful ways to manage garden problems.</li>
+          <li><strong>Leave a little natural cover.</strong> Where practical, wait until spring to cut back some stems and remove fallen leaves; they can shelter beneficial insects.</li>
+          <li><strong>Give it time.</strong> Many native perennials spend their first season or two building roots before reaching their full size.</li>
+        </ul>
+      </div>
+      <div class="tips-photo-stack" aria-label="Garden and pollinator photographs">
+        <figure>
+          <img src="images/swallowtail.jpg" alt="Swallowtail butterfly visiting a flower" loading="lazy">
+          <figcaption>Welcome butterflies</figcaption>
+        </figure>
+        <figure>
+          <img src="images/honey_bee.jpg" alt="Honeybee gathering nectar from a flower" loading="lazy">
+          <figcaption>Make room for pollinators</figcaption>
+        </figure>
+        <figure>
+          <img src="images/ladybug_larva.jpg" alt="Ladybug larva on a leaf" loading="lazy">
+          <figcaption>Protect helpful insects</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="tips-native-plants">
+      <div class="section-wrap">
+        <div class="tips-plant-heading">
+          <p class="eyebrow eyebrow-dark">A few Wisconsin favorites</p>
+          <h2>Native Plants to Get to Know</h2>
+          <p>These are four examples featured in our shop. Check each plant's mature size and growing needs before choosing a spot.</p>
+        </div>
+        <div class="tips-plant-grid">
+          <article class="tips-plant">
+            <h3>Wild Bergamot</h3>
+            <em>Monarda fistulosa</em>
+            <p>A fragrant summer-blooming perennial with lavender-pink flowers that attract bees and butterflies. Grows well in sunny to partly sunny locations.</p>
+          </article>
+          <article class="tips-plant">
+            <h3>Butterfly Weed</h3>
+            <em>Asclepias tuberosa</em>
+            <p>Bright orange flowers bring color to sunny, well-drained spots. It is a milkweed and an important host plant for monarch caterpillars.</p>
+          </article>
+          <article class="tips-plant">
+            <h3>Purple Prairie Clover</h3>
+            <em>Dalea purpurea</em>
+            <p>A prairie wildflower with distinctive purple blooms. It prefers sunny locations and well-drained soil and is visited by pollinators.</p>
+          </article>
+          <article class="tips-plant">
+            <h3>Wild Columbine</h3>
+            <em>Aquilegia canadensis</em>
+            <p>A spring-blooming native with red and yellow flowers. It grows in partial shade to sun and can provide an early-season nectar source.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips-reminder">
+      <h2>Every Garden Can Make a Difference</h2>
+      <p>Whether you plant one flower or create a whole native garden, each thoughtful choice helps make more room for nature. Start small, learn as you grow, and enjoy the process.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">Rooted Earth <span>GREENHOUSE</span></a>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="about_us.html">About Us</a>
+      <a href="shop.html">Shop</a>
+      <a href="tips.html">Tips</a>
+      <a href="activities.html">Activities</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="copyright">A greenhouse concept celebrating plants, pollinators, and community.</p>
+  </footer>
 </body>
 </html>
