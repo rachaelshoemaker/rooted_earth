@@ -1,26 +1,139 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8"> 
-<title> Rooted Earth </title>
-<link rel="stylesheet" type="text.css" href="reset.css">
-<link rel="stylesheet" type="text/css" href="css/style_sheet.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Rooted Earth's sample workshops, seasonal gatherings, wellness activities, and creative community events.">
+  <title>Activities &amp; Workshops | Rooted Earth Greenhouse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style_sheet.css">
+  <style>
+    .activities-intro{max-width:850px;padding-top:62px;padding-bottom:48px;text-align:center}
+    .activities-intro h2,.activity-heading h2{margin:0 0 15px;color:var(--forest);font:500 clamp(32px,4vw,46px)/1.15 var(--serif)}
+    .activities-intro>p:not(.eyebrow){color:#4d594d}
+    .concept-note{max-width:820px;margin:0 auto 34px;padding:13px 18px;border-left:3px solid var(--gold);background:var(--cream-deep);color:#4d594d;text-align:left;font-size:13px}
+    .activities-section{padding:58px 0 68px;background:#eae6d9}
+    .activity-heading{max-width:760px;margin:0 auto 32px;text-align:center}
+    .activity-heading>p:last-child{color:#596456}
+    .activity-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .activity-card{display:flex;flex-direction:column;overflow:hidden;border-radius:13px;background:var(--cream);box-shadow:0 8px 24px rgba(31,53,37,.08)}
+    .activity-card img{display:block;width:100%;height:190px;object-fit:cover}
+    .activity-card-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:20px 20px 22px}
+    .activity-tag{display:inline-block;padding:5px 9px;border-radius:999px;background:#dce4d4;color:#314b32;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+    .activity-card h3{margin:12px 0 8px;color:var(--forest);font:600 23px var(--serif)}
+    .activity-card p{margin:0 0 14px;color:#596456;font-size:13px}
+    .activity-meta{display:block;margin-top:auto;padding-top:12px;border-top:1px solid #ddd6c5;color:#687160;font-size:11px;font-weight:600}
+    .creative-feature{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,5vw,65px);padding-top:70px;padding-bottom:70px}
+    .creative-feature-copy h2{margin:0 0 15px;color:var(--forest);font:500 clamp(32px,4vw,44px)/1.15 var(--serif)}
+    .creative-feature-copy>p:not(.eyebrow){color:#596456;font-size:14px}
+    .creative-image{min-height:320px;overflow:hidden;border-radius:14px;background:var(--sage)}
+    .creative-image img{display:block;width:100%;height:100%;min-height:320px;object-fit:cover}
+    .future-label{display:inline-block;margin-top:8px;padding:6px 11px;border:1px solid #d4c8a9;border-radius:999px;color:var(--moss);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .activities-bottom{margin:0 clamp(20px,4vw,55px) 30px;padding:32px clamp(24px,5vw,60px);border-radius:14px;background:var(--forest);color:var(--cream);text-align:center}
+    .activities-bottom h2{margin:0 0 8px;color:var(--cream);font:500 clamp(27px,3vw,36px)/1.2 var(--serif)}
+    .activities-bottom p{max-width:760px;margin:0 auto;color:#e2dfd1;font-size:14px}
+    @media(max-width:900px){.activity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.creative-feature{grid-template-columns:1fr}.creative-image{max-height:380px}}
+    @media(max-width:650px){.activities-intro{padding-top:48px;padding-bottom:38px}.activities-section{padding:46px 0 50px}.activity-grid{grid-template-columns:1fr}.activity-card img{height:215px}.creative-feature{padding-top:48px;padding-bottom:50px}.creative-image,.creative-image img{min-height:230px}.activities-bottom{margin:0 14px 18px;padding:26px 22px}}
+  </style>
 </head>
-
 <body>
-<div id="wrapper">
-	<header><h1><img src="images/Logo.jpg" class="logo"/> Rooted Earth Greenhouse </h1></header>
-	<nav><a href="index.html"> Home</a>
-		<a href="about_us.html"> Contact</a>
-		<a href="shop.html"> Shop</a>
-		<a href="tips.html"> Tips</a>
-		<a href="activities.html"> Activities </a>
-	</nav>
-	<h3> To Be Announced Upon Opening </h3>
-<div id="goal">	
- <p>The activities have not been planned quite yet. Thank you for your patience. </p>
- </div>
-<footer> Copyright &copy; Rooted Earth 2024</footer>
-</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Rooted Earth Greenhouse home">
+      <span class="brand-mark" aria-hidden="true">❧</span>
+      <span class="brand-name">Rooted Earth<span>GREENHOUSE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about_us.html">About Us</a><a href="shop.html">Shop</a>
+      <a href="tips.html">Tips</a><a class="active" href="activities.html" aria-current="page">Activities</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-content">
+        <p class="eyebrow">Gather • Create • Grow</p>
+        <h1>More than<br><em>a greenhouse.</em></h1>
+        <p>Seasonal workshops, creative experiences, and community activities inspired by nature.</p>
+      </div>
+    </section>
+    <section class="activities-intro section-wrap">
+      <p class="eyebrow eyebrow-dark">A place to come together</p>
+      <h2>Make Room for Something Wonderful</h2>
+      <p>Rooted Earth is imagined as a place to connect with nature, learn something new, and spend time with others. From hands-on planting workshops to relaxing wellness gatherings, activities will celebrate creativity and community in every season.</p>
+      <div class="concept-note"><strong>Planning ahead:</strong> The activities shown here are examples of events Rooted Earth may offer in the future. Dates, pricing, instructors, and registration details have not been announced. No events are currently available to book.</div>
+    </section>
+    <section class="activities-section">
+      <div class="section-wrap">
+        <div class="activity-heading">
+          <p class="eyebrow eyebrow-dark">Imagine what's possible</p>
+          <h2>Workshops &amp; Gatherings</h2>
+          <p>A sample of the experiences that could bring people together at Rooted Earth.</p>
+        </div>
+        <div class="activity-grid">
+          <article class="activity-card">
+            <img src="images/mushroom.jpg" alt="A peaceful natural setting with greenery" loading="lazy">
+            <div class="activity-card-copy"><span class="activity-tag">Wellness</span><h3>Garden Yoga</h3>
+              <p>Enjoy a gentle yoga session in a calm, plant-filled setting. A chance to stretch, slow down, and reconnect with nature.</p>
+              <span class="activity-meta">Possible seasonal outdoor class</span></div>
+          </article>
+          <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A collection of potted flowers and greenery" loading="lazy">
+            <div class="activity-card-copy"><span class="activity-tag">Hands-on workshop</span><h3>Porch Pot Workshop</h3>
+              <p>Design a welcoming seasonal container with a mix of color, texture, and greenery to brighten a porch or patio.</p>
+              <span class="activity-meta">Possible spring, summer, and fall sessions</span></div>
+          </article>
+          <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Seasonal greenery and natural decorative details" loading="lazy">
+            <div class="activity-card-copy"><span class="activity-tag">Seasonal craft</span><h3>Wreath-Making Workshop</h3>
+              <p>Create a seasonal wreath using greenery, dried flowers, and other nature-inspired materials.</p>
+              <span class="activity-meta">Possible autumn and winter sessions</span></div>
+          </article>
+          <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A variety of healthy green houseplants" loading="lazy">
+            <div class="activity-card-copy"><span class="activity-tag">Gardening</span><h3>Plant Care &amp; Native Plant Basics</h3>
+              <p>Learn simple plant-care skills and discover how Wisconsin-native plants can support pollinators and local wildlife.</p>
+              <span class="activity-meta">Possible beginner-friendly workshop</span></div>
+          </article>
+          <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A creative tabletop workspace" loading="lazy">
+            <div class="activity-card-copy"><span class="activity-tag">Creative gathering</span><h3>Paint &amp; Plant Night</h3>
+              <p>Spend a relaxed evening painting a simple pot or plant-inspired piece, then take home a little greenery.</p>
+              <span class="activity-meta">Possible evening community event</span></div>
+          </article>
+          <article class="activity-card">
+            <img src="images/honey_bee.jpg" alt="A bee visiting a flower" loading="lazy">
+            <div class="activity-card-copy"><span class="activity-tag">Nature &amp; learning</span><h3>Pollinator Discovery</h3>
+              <p>Explore the role of bees, butterflies, and other helpful insects, and get ideas for making a yard more pollinator-friendly.</p>
+              <span class="activity-meta">Possible family-friendly learning event</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="creative-feature section-wrap">
+      <div class="creative-feature-copy">
+        <p class="eyebrow eyebrow-dark">An off-season idea</p>
+        <h2>A Creative Space for Every Season</h2>
+        <p>When greenhouse activity slows down, Rooted Earth may explore hosting special creative experiences in the space. One idea is an occasional guest tattoo artist or small tattoo studio experience during the off-season, bringing a different kind of artistry into the greenhouse setting.</p>
+        <p>This is an early concept only. Any future tattoo services would depend on the business being established, a suitably licensed and qualified adult artist, and the space meeting all applicable health, safety, and local requirements. No tattoo services or appointments are currently offered.</p>
+        <span class="future-label">Future concept • Details to be announced</span>
+      </div>
+      <div class="creative-image">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdeb277a3?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Artist's creative workspace with sketchbook and drawing tools" loading="lazy">
+      </div>
+    </section>
+    <section class="activities-bottom">
+      <h2>There Is Always Room to Grow</h2>
+      <p>Whether it's learning a new skill, making something by hand, or enjoying a quiet moment among the plants, Rooted Earth hopes to make space for experiences that bring people together.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">Rooted Earth <span>GREENHOUSE</span></a>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a><a href="about_us.html">About Us</a><a href="shop.html">Shop</a>
+      <a href="tips.html">Tips</a><a href="activities.html">Activities</a><a href="contact.html">Contact</a>
+    </nav>
+    <p class="copyright">A greenhouse concept celebrating plants, pollinators, and community.</p>
+  </footer>
 </body>
 </html>
